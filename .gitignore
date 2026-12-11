@@ -1,0 +1,13 @@
+# Variables de entorno (contienen contraseñas)
+.env
+.env.example
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+
+# Dependencias y logs
+vendor/
+node_modules/
+*.log
